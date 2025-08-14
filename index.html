@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Michael Adede — Portfolio</title>
+  <meta name="description" content="Responsive web design portfolio for Michael Adede: projects, academics, favourites, and contact." />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav id="top" class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#hero">Michael<span class="text-primary">Adede</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="navMenu" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#academics">Academics</a></li>
+          <li class="nav-item"><a class="nav-link" href="#favourites">Favourites</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="hero" class="py-5 bg-light">
+    <div class="container">
+      <div class="row align-items-center py-5">
+        <div class="col-lg-6 order-lg-1 order-2">
+          <h1 class="display-5 fw-extrabold">Hi, I'm Michael 👋</h1>
+          <p class="lead">Business Informatics student in Hungary, aiming for a career in <span class="fw-semibold">software engineering, data/security engineering</span> &mdash; building clean, reliable systems.</p>
+          <div class="d-flex gap-2 flex-wrap">
+            <a href="#projects" class="btn btn-primary btn-lg">See my work</a>
+            <a href="#contact" class="btn btn-outline-secondary btn-lg">Get in touch</a>
+          </div>
+          <p class="small text-muted mt-3">This site is fully responsive and built with Bootstrap 5.</p>
+        </div>
+        <div class="col-lg-6 order-lg-2 order-1 text-center">
+          <img src="assets/img/hero-illustration.svg" class="img-fluid" alt="Developer illustration" />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section id="about" class="section-padding">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-md-5 text-center">
+          <img src="assets/img/profile-placeholder.png" class="rounded-4 img-fluid shadow-sm" alt="Profile photo placeholder">
+        </div>
+        <div class="col-md-7">
+          <h2 class="section-title">About Me</h2>
+          <p>I study <strong>Business Informatics</strong> and enjoy the technical side: algorithms, security, data, and cloud. I like building practical things that work and scale. My career goal is to move into <strong>Software Engineering</strong> (security, data, or cloud), and I’m currently developing a thesis project on <em>Securing Data Pipelines with SSL/TLS</em>.</p>
+          <ul class="list-unstyled">
+            <li class="mb-2">✅ Comfortable with: Python, Java, SQL, basic HTML/CSS/JS, Bootstrap</li>
+            <li class="mb-2">✅ Interests: security engineering, data engineering, cloud & distributed systems</li>
+            <li class="mb-2">📍 Based in Hungary; open to roles in Budapest, Vienna, and across the EU</li>
+          </ul>
+          <div class="d-flex gap-3">
+            <a class="btn btn-outline-primary" href="#academics">See academics</a>
+            <a class="btn btn-primary" href="#projects">See projects</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section-padding bg-light">
+    <div class="container">
+      <h2 class="section-title text-center mb-4">Projects</h2>
+      <p class="text-center mb-5">A selection of coursework and practice work. Source code links can be added later.</p>
+      <div class="row g-4">
+        <!-- Project card template -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">Four Queens (AI)</h5>
+              <p class="card-text">State-space search implementation with custom <code>actions</code>, <code>result</code>, and goal testing. Demonstrates heuristic thinking and debugging.</p>
+            </div>
+            <div class="card-footer bg-transparent border-0">
+              <a class="btn btn-sm btn-outline-primary disabled">Repo (add link)</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">Tower of Hanoi</h5>
+              <p class="card-text">Object-oriented solver with clear state transitions. Focus on correctness, recursion, and clean APIs.</p>
+            </div>
+            <div class="card-footer bg-transparent border-0">
+              <a class="btn btn-sm btn-outline-primary disabled">Repo (add link)</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">Water Jug Problem</h5>
+              <p class="card-text">Explores different pouring actions and results for three cups; good example of modeling transitions.</p>
+            </div>
+            <div class="card-footer bg-transparent border-0">
+              <a class="btn btn-sm btn-outline-primary disabled">Repo (add link)</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">Naive Bayes Sentiment</h5>
+              <p class="card-text">From-scratch text preprocessing, vocabulary building, training, and testing on movie reviews.</p>
+            </div>
+            <div class="card-footer bg-transparent border-0">
+              <a class="btn btn-sm btn-outline-primary disabled">Repo (add link)</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">SSL/TLS Data Pipeline (Thesis)</h5>
+              <p class="card-text">Client–server demo where a company client communicates with a server storing an Excel dataset, secured via TLS. Focus: cryptography in practice.</p>
+            </div>
+            <div class="card-footer bg-transparent border-0">
+              <a class="btn btn-sm btn-outline-primary disabled">Repo (add link)</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">Big Data Practice</h5>
+              <p class="card-text">Hands-on with Hadoop/Spark basics: ETL pipelines, aggregations, and visualization-ready outputs.</p>
+            </div>
+            <div class="card-footer bg-transparent border-0">
+              <a class="btn btn-sm btn-outline-primary disabled">Repo (add link)</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Academics -->
+  <section id="academics" class="section-padding">
+    <div class="container">
+      <h2 class="section-title text-center mb-4">Academics</h2>
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <div class="p-4 rounded-4 border h-100">
+            <h5 class="fw-bold">Degree</h5>
+            <p>BS in <strong>Business Informatics</strong>, Hungary. Focused on software, data, and security.</p>
+            <h6 class="mt-4">Selected Courses</h6>
+            <ul>
+              <li>Data Structures & Algorithms, Programming I–II</li>
+              <li>Database Systems, Information & Knowledge Management</li>
+              <li>Foundations of AI, Big Data Analytics, Data Visualization</li>
+              <li>Computer & Data Security, Advanced Data Security</li>
+              <li>Decision Support Systems, Business Intelligence in Practice</li>
+              <li>Introduction to SAP (End User & Developer)</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="p-4 rounded-4 border h-100">
+            <h5 class="fw-bold">Goals</h5>
+            <ul>
+              <li>Master’s in Software Engineering</li>
+              <li>Entry roles: Software Engineer, Security/Data Engineer, Cloud Engineer</li>
+              <li>Build high-earning, high-impact career in EU</li>
+            </ul>
+            <h6 class="mt-4">Strengths</h6>
+            <ul>
+              <li>Solid fundamentals and fast learner</li>
+              <li>Clean, readable code; test-driven mindset</li>
+              <li>Comfort presenting technical work clearly</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Favourites -->
+  <section id="favourites" class="section-padding bg-light">
+    <div class="container">
+      <h2 class="section-title text-center mb-4">Favourites</h2>
+      <div class="row g-4 text-center">
+        <div class="col-6 col-md-3">
+          <div class="icon-box shadow-sm">
+            <div class="icon">🏈</div>
+            <div class="label">Football</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="icon-box shadow-sm">
+            <div class="icon">💻</div>
+            <div class="label">Coding</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="icon-box shadow-sm">
+            <div class="icon">🍝</div>
+            <div class="label">Pasta</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="icon-box shadow-sm">
+            <div class="icon">🎧</div>
+            <div class="label">Music</div>
+          </div>
+        </div>
+      </div>
+      <p class="text-center mt-4 mb-0 small text-muted">Customize these to your real favourites any time.</p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section-padding">
+    <div class="container">
+      <h2 class="section-title text-center mb-4">Contact</h2>
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="p-4 rounded-4 border">
+            <p class="mb-4">Want to collaborate or hire me? Reach out.</p>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <a class="btn w-100 btn-outline-secondary" href="mailto:YOUR_EMAIL@example.com">Email</a>
+              </div>
+              <div class="col-md-6">
+                <a class="btn w-100 btn-outline-secondary" href="https://www.linkedin.com/in/YOUR_LINKEDIN" target="_blank" rel="noopener">LinkedIn</a>
+              </div>
+              <div class="col-md-6">
+                <a class="btn w-100 btn-outline-secondary" href="https://github.com/YOUR_GITHUB" target="_blank" rel="noopener">GitHub</a>
+              </div>
+              <div class="col-md-6">
+                <a class="btn w-100 btn-outline-secondary" href="#top">Back to top</a>
+              </div>
+            </div>
+            <p class="small text-muted mt-3">Replace the placeholders above with your real links.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-4 border-top">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <span class="small">&copy; <span id="year"></span> Michael Adede. Built with Bootstrap.</span>
+      <div class="d-flex gap-3">
+        <a class="text-decoration-none small" href="#about">About</a>
+        <a class="text-decoration-none small" href="#projects">Projects</a>
+        <a class="text-decoration-none small" href="#academics">Academics</a>
+        <a class="text-decoration-none small" href="#favourites">Favourites</a>
+        <a class="text-decoration-none small" href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
